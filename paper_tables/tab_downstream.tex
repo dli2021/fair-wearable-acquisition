@@ -1,0 +1,21 @@
+\begin{tabular}{lccc@{\hskip 8pt}ccc@{\hskip 14pt}ccc@{\hskip 8pt}ccc}
+\toprule
+& \multicolumn{6}{c}{\textbf{PTB-XL}} & \multicolumn{6}{c}{\textbf{WEAR-NHANES}}\tabularnewline
+\cmidrule(lr){2-7}\cmidrule(lr){8-13}
+& \multicolumn{3}{c}{standard budget} & \multicolumn{3}{c}{scarce budget} & \multicolumn{3}{c}{standard budget} & \multicolumn{3}{c}{scarce budget}\tabularnewline
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}
+Policy & drift$\downarrow$ & worst$\uparrow$ & AUC$\uparrow$ & drift$\downarrow$ & worst$\uparrow$ & AUC$\uparrow$ & drift$\downarrow$ & worst$\uparrow$ & AUC$\uparrow$ & drift$\downarrow$ & worst$\uparrow$ & AUC$\uparrow$\tabularnewline
+\midrule
+Bang-per-Capacity Greedy & 0.164 & 0.809 & 0.849 & 0.209 & 0.744 & 0.785 & 0.085 & 0.617 & 0.651 & 0.177 & 0.592 & 0.624\tabularnewline
+Greedy, random-corpus scorer & 0.169 & 0.807 & 0.846 & 0.217 & 0.756 & 0.795 & 0.076 & 0.589 & 0.620 & 0.167 & 0.564 & 0.587\tabularnewline
+\midrule
+Proportional Quota & \textbf{0.005} & \textbf{0.817} & \textbf{0.857} & \textbf{0.007} & \textbf{0.762} & \textbf{0.800} & \textbf{0.018} & 0.616 & 0.648 & \textbf{0.008} & \textbf{0.601} & \textbf{0.635}\tabularnewline
+Fair-Matroid Greedy & 0.057 & 0.816 & 0.855 & 0.197 & 0.739 & 0.781 & 0.026 & 0.619 & 0.650 & 0.118 & 0.596 & 0.627\tabularnewline
+Fair-Matroid, rate-relative & 0.057 & 0.816 & 0.855 & 0.060 & 0.754 & 0.794 & 0.025 & \textbf{0.623} & \textbf{0.654} & 0.033 & 0.598 & 0.627\tabularnewline
+LP + Randomised Rounding & 0.058 & 0.814 & 0.854 & 0.198 & 0.742 & 0.784 & 0.028 & 0.618 & 0.649 & 0.122 & 0.590 & 0.625\tabularnewline
+\midrule
+\textbf{PDFM (ours)} & 0.057 & 0.816 & 0.855 & 0.193 & 0.745 & 0.785 & 0.025 & 0.621 & \textbf{0.654} & 0.123 & 0.599 & 0.630\tabularnewline
+PDFM, random-corpus scorer & 0.056 & 0.806 & 0.844 & 0.205 & 0.755 & 0.794 & 0.027 & 0.593 & 0.627 & 0.121 & 0.559 & 0.579\tabularnewline
+\textbf{PDFM-rel (ours)} & 0.056 & 0.814 & 0.854 & 0.041 & 0.754 & 0.796 & 0.025 & 0.618 & 0.649 & 0.037 & 0.600 & 0.632\tabularnewline
+\bottomrule
+\end{tabular}%

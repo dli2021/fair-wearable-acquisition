@@ -1,0 +1,21 @@
+{
+  "auroc_test_slice": 0.8483412462424647,
+  "auprc_test_slice": 0.9277027083210709,
+  "brier_test_slice": 0.1500987197385589,
+  "ece_test_slice": 0.041935651959309185,
+  "auroc_val_slice": 0.8662571392797633,
+  "auroc_test_record": 0.8632050351914572,
+  "auprc_test_record": 0.9350850018665403,
+  "auroc_male_test": 0.8469641074034653,
+  "auroc_female_test": 0.8522400467623563,
+  "sex_auroc_gap": 0.005275939358891035,
+  "auroc_young_test": 0.7714466546112115,
+  "auroc_old_test": 0.8920111400264803,
+  "age_auroc_gap": 0.12056448541526876,
+  "n_train_slices": 75115,
+  "n_val_slices": 9710,
+  "n_test_slices": 9520,
+  "n_train_records": 15023,
+  "n_test_records": 1904,
+  "fit_seconds": 42.532830238342285
+}
